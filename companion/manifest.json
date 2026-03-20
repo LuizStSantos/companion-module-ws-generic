@@ -1,0 +1,27 @@
+{
+    "$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+    "id": "companion-module-ws-generic",
+    "name": "WebSocket Generic",
+    "shortname": "WS Generic",
+    "description": "Generic WebSocket controller - send hex or text commands to any WebSocket device",
+    "version": "0.1.0",
+    "license": "MIT",
+    "repository": "git+https://github.com/LuizStSantos/companion-module-ws-generic.git",
+    "bugs": "https://github.com/LuizStSantos/companion-module-ws-generic/issues",
+    "maintainers": [
+        {
+            "name": "Luiz Stormorwski dos Santos",
+            "email": "luiz.st.santos@gmail.com"
+        }
+    ],
+    "runtime": {
+        "type": "node22",
+        "api": "nodejs-ipc",
+        "apiVersion": "0.0.0",
+        "entrypoint": "../src/main.js"
+    },
+    "legacyIds": [],
+    "manufacturer": "Generic",
+    "products": ["WebSocket Device"],
+    "keywords": ["websocket", "hex", "generic", "ws", "audio", "video", "lighting"]
+}
